@@ -19,8 +19,9 @@
 3. Clone *your fork*, run the notebooks, experiment, commit and push your progress.
 
 ```bash
-git clone https://github.com/<your-username>/decision-trees-big-data-ml.git
+git clone https://github.com/tsedeniyafiseha/decision-trees-big-data-ml.git
 cd decision-trees-big-data-ml
+git switch exercises  # completed solutions in this fork
 ```
 
 ---
@@ -69,10 +70,17 @@ python -m pip install -r requirements.txt
 python run_notebooks.py
 ```
 
-The runner saves outputs in both notebooks and stops on execution errors. Pruning and
-ensemble comparisons use five-fold CV on training data. The exercises reuse the lesson's
+The runner clears old outputs, executes each notebook from a fresh kernel, checks that
+every code cell ran in order, and stops on execution errors or failed CV fits. Answer
+tables are generated from the current calculations rather than manually transcribed.
+Pruning uses 25% of training data to discover candidate alphas and five-fold CV on the
+disjoint remaining 75% to select alpha, then refits on all training rows. Ensemble CV
+uses the full training partition. The exercises reuse the lesson's
 holdout for comparison; a new final holdout is needed for an unbiased deployment estimate.
+For the underlying concepts, see scikit-learn's [data leakage guidance](https://scikit-learn.org/stable/common_pitfalls.html)
+and [cost-complexity pruning example](https://scikit-learn.org/stable/auto_examples/tree/plot_cost_complexity_pruning.html).
 Regression uses a fixed reference year of 2026 for reproducible `Car_Age` values.
+Colab dataset downloads are pinned to the original dataset commit; local CSVs take precedence.
 `requirements-tested.txt` records the exact packages used with Python 3.12.14 on macOS
 arm64; install that file instead of `requirements.txt` to reproduce this environment.
 
