@@ -44,8 +44,8 @@ decision-trees-big-data-ml/
 
 | # | Notebook | Task | Dataset | Open in Colab |
 |---|----------|------|---------|---------------|
-| 1 | [Decision Tree Classification](01_decision_tree_classification.ipynb) | Predict if a customer subscribes to a term deposit | `bank_marketing.csv` (11,162 rows) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ab3lT/decision-trees-big-data-ml/blob/main/01_decision_tree_classification.ipynb) |
-| 2 | [Decision Tree Regression](02_decision_tree_regression.ipynb) | Predict a car's price (MSRP) | `Car Price Prediction.csv` (11,914 rows) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ab3lT/decision-trees-big-data-ml/blob/main/02_decision_tree_regression.ipynb) |
+| 1 | [Decision Tree Classification](01_decision_tree_classification.ipynb) | Predict if a customer subscribes to a term deposit | `bank_marketing.csv` (11,162 rows) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tsedeniyafiseha/decision-trees-big-data-ml/blob/exercises/01_decision_tree_classification.ipynb) |
+| 2 | [Decision Tree Regression](02_decision_tree_regression.ipynb) | Predict a car's price (MSRP) | `Car Price Prediction.csv` (11,914 rows) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tsedeniyafiseha/decision-trees-big-data-ml/blob/exercises/02_decision_tree_regression.ipynb) |
 
 All cells are **already executed**, so you can read the outputs and plots directly on GitHub.
 
