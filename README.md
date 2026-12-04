@@ -49,6 +49,37 @@ decision-trees-big-data-ml/
 
 All cells are **already executed**, so you can read the outputs and plots directly on GitHub.
 
+### Completed assignment work
+
+Section **12. Completed exercises** in each notebook contains the solutions, code,
+comparison tables, mathematical checks, plots and explanations. The original lesson
+and exercise prompts are retained above the solutions.
+
+| Notebook | Solutions |
+|---|---|
+| 01 Classification | All 6: duration leakage, entropy/root information gain, calendar/history features, scaling, cost-complexity pruning, random forest and training-sample variance |
+| 02 Regression | All 7: log target, median leaves, manufacturer importance, scaling, pruning, random forest/gradient boosting, group holdout by Model |
+
+To reproduce the outputs from fresh kernels, run from this directory:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python run_notebooks.py
+```
+
+The runner saves outputs in both notebooks and stops on execution errors. Pruning and
+ensemble comparisons use five-fold CV on training data. The exercises reuse the lesson's
+holdout for comparison; a new final holdout is needed for an unbiased deployment estimate.
+Regression uses a fixed reference year of 2026 for reproducible `Car_Age` values.
+`requirements-tested.txt` records the exact packages used with Python 3.12.14 on macOS
+arm64; install that file instead of `requirements.txt` to reproduce this environment.
+
+The two PDFs are original reference tree diagrams. `make_ridehail_data.py` is a separate
+synthetic-data generator for Lab 2; this repository contains no accompanying Lab 2 task
+sheet. Its generated files are not needed for the exercises in notebooks 01 and 02.
+
 ### What each notebook covers
 1. **Concepts** – root, internal nodes, leaves, depth, the CART greedy algorithm
 2. **Mathematics** – impurity measures, split criterion, worked examples (verified in code)
